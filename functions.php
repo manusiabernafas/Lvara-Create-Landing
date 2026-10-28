@@ -1,6 +1,6 @@
 <?php
 /**
- * Nusantara Landing — bootstrap tema.
+ * Lvara create — bootstrap tema.
  *
  * Berisi setup tema, enqueue aset, area widget, opsi Customizer,
  * custom post type (Layanan & Testimoni), serta handler form kontak.
@@ -473,7 +473,7 @@ function nusantara_fields() {
 			'section'  => 'warna',
 			'type'     => 'color',
 			'label'    => __( 'Warna brand', 'nusantara-landing' ),
-			'default'  => '#1d4ed8',
+			'default'  => '#c75c86',
 			'sanitize' => 'sanitize_hex_color',
 		),
 	);

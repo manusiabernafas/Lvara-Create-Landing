@@ -1,4 +1,4 @@
-=== Nusantara Landing ===
+=== Lvara create ===
 Contributors: nusantarastudio
 Requires at least: 6.0
 Tested up to: 6.7
@@ -14,7 +14,7 @@ tanpa menyentuh kode.
 
 == Deskripsi ==
 
-Nusantara Landing dibuat untuk perusahaan yang butuh satu halaman profil yang
+Lvara create dibuat untuk perusahaan yang butuh satu halaman profil yang
 rapi dan cepat, bukan tema serba bisa yang berat.
 
 Yang sudah termasuk:

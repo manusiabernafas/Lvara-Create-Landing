@@ -1,7 +1,7 @@
 /*
-Theme Name: Nusantara Landing
+Theme Name: Lvara create
 Theme URI: https://example.com/nusantara-landing
-Author: Nusantara Studio
+Author: Lvara create
 Author URI: https://example.com
 Description: Tema WordPress klasik yang ringan dan fokus untuk landing page perusahaan. Dilengkapi hero, layanan, tentang, testimoni, CTA, dan kontak — semuanya bisa diatur lewat Customizer tanpa menyentuh kode. Tanpa build step, tanpa dependensi eksternal.
 Version: 1.0.0
@@ -18,10 +18,10 @@ Tags: landing-page, one-column, custom-logo, custom-menu, custom-colors, feature
    1. Design tokens
    ========================================================================== */
 :root {
-  --brand: #1d4ed8;
-  --brand-rgb: 29, 78, 216;
-  --brand-dark: #1740b0;
-  --brand-tint: #eff4ff;
+  --brand: #c75c86;
+  --brand-rgb: 199, 92, 134;
+  --brand-dark: #a8456c;
+  --brand-tint: #fff1f6;
 
   --ink: #0b1220;
   --ink-2: #1e293b;
@@ -29,10 +29,10 @@ Tags: landing-page, one-column, custom-logo, custom-menu, custom-colors, feature
   --muted-2: #8494a9;
 
   --bg: #ffffff;
-  --surface: #f7f9fc;
-  --surface-2: #eef2f8;
-  --border: #e4e9f1;
-  --border-strong: #d3dbe7;
+  --surface: #fff8fb;
+  --surface-2: #f8edf2;
+  --border: #f0dce5;
+  --border-strong: #e5c7d4;
 
   --ok: #0f9d58;
   --wa: #25d366;

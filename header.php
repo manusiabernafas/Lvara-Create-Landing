@@ -33,7 +33,7 @@ $nusantara_kontak_url = is_front_page() ? '#kontak' : home_url( '/#kontak' );
 				?>
 				<a class="site-logo" href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home">
 					<span class="logo-mark" aria-hidden="true"><?php echo nusantara_icon( 'spark' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- SVG statis. ?></span>
-					<span class="logo-text"><?php bloginfo( 'name' ); ?></span>
+					<span class="logo-text">Lvara create</span>
 				</a>
 				<?php
 			}
